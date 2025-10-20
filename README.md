@@ -1,5 +1,7 @@
 # ESPiezometer — Open Hardware ESP32-C3 Device for Piezometric Sensor Installation and Validation
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17400783.svg)](https://doi.org/10.5281/zenodo.17400783)
+
 <!-- Cover Image -->
 ![ESPiezometer Front View](5_Documentation/ESPiezometer_Assembled_Device_Front_View.png)
 
@@ -88,6 +90,30 @@ This repository includes:
 - ✔ Media evidence and CSV data with **DOI on Zenodo**
 - ✔ Build instructions, wiring documentation and field test report
 - ✔ Complete license stack (**CERN-OHL-P**, **CERN-OHL-W**, **GPLv3**, **CC-BY-4.0**)
+
+---
+
+## Citation / Referencing
+
+If you use this hardware in academic work, certification reports, or derivative designs, please cite it as follows:
+
+> **Blanco, A. (2025). ESPiezometer: Open Hardware ESP32-C3 Device for Field Installation and Validation of RS485 Piezometric Sensors (Version v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.17400783**
+
+### BibTeX Reference (for publications or HardwareX submission)
+
+```bibtex
+@misc{Blanco_ESPiezometer_2025,
+  author       = {Armando Blanco},
+  title        = {ESPiezometer: Open Hardware ESP32-C3 Device for Field Installation and Validation of RS485 Piezometric Sensors},
+  year         = {2025},
+  version      = {v1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.17400783},
+  url          = {https://doi.org/10.5281/zenodo.17400783}
+}
+```
+
+For future versions, you may alternatively cite all revisions using the generic DOI: **10.5281/zenodo.17400782**
 
 ---
 
