@@ -1,7 +1,7 @@
 # ESPiezometer — Open Hardware ESP32-C3 Device for Piezometric Sensor Installation and Validation
 
 <!-- Cover Image -->
-![ESPiezometer Front View](5_Documentation/ESPiezometer_Assembled_Device_Front_View.PNG)
+![ESPiezometer Front View](5_Documentation/ESPiezometer_Assembled_Device_Front_View.png)
 
 ---
 
