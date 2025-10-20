@@ -1,0 +1,68 @@
+# ==========================================
+# General
+# ==========================================
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
+*.log
+
+# ==========================================
+# Arduino / Firmware (ESP32)
+# ==========================================
+*.ino.*
+*.elf
+*.bin
+*.hex
+*.map
+*.dmp
+*.lst
+*.o
+*.a
+*.pyc
+/build/
+__pycache__/
+
+# ==========================================
+# KiCad Files (Ignore Cache and Autosave Only)
+# Keep .kicad_sch, .kicad_pcb, Gerbers, and fabrication files
+# ==========================================
+*.kicad_prl
+*.-bak
+*-backups
+*-autosave*
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.net
+*.xml
+*.tmp
+*.json
+fp-info-cache
+sym-lib-table~
+fp-lib-table~
+*.000
+*.cache.lib
+*.dcm
+
+# ==========================================
+# 3D Cache Files
+# ==========================================
+*.wrl
+*.step
+*.step.bak
+*.3dshapes/
+
+# ==========================================
+# App Inventor / Android Artifacts
+# ==========================================
+*.aab
+*.keystore
+
+# NOTE: APK (.apk) and AIA (.aia) files SHOULD be included,
+# so we do NOT ignore them.
+
+# ==========================================
+# OSHWA / Documentation Assets
+# ==========================================
+# NOTE: We KEEP PDF, PNG, STL, CSV, BOM, Gerbers, etc.
+# These are part of open hardware documentation and MUST remain.
